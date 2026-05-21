@@ -1,0 +1,16 @@
+pandas>=2.0
+sqlalchemy>=2.0
+psycopg2-binary
+lxml
+paramiko>=3.4
+tenacity>=8.2
+httpx>=0.27
+requests>=2.31
+httpx>=0.27.0
+lxml>=5.2.0
+pandas>=2.2.0
+SQLAlchemy>=2.0.0
+psycopg2-binary>=2.9.0
+httpx>=0.27,<1.0
+lxml>=5.2,<6.0
+paramiko>=3.4,<4.0
